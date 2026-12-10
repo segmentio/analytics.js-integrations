@@ -1,0 +1,5 @@
+review_context:
+  files:
+    - README.md
+    - AGENTS.md
+    - .claude/rules/eng-automated-reviews.md
